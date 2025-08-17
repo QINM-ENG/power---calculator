@@ -1,0 +1,23 @@
+{
+    "name": "电力工程计算器",
+    "short_name": "电力计算器",
+    "description": "专业的电力工程计算工具，包含科学计算、复测计算、弧垂测控等功能",
+    "start_url": "index.html",
+    "display": "standalone",
+    "background_color": "#1a2a6c",
+    "theme_color": "#1a2a6c",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='45' fill='%234361ee'/%3E%3Cpath d='M30,40 L70,40 L70,60 L30,60 Z M50,20 L50,30 M50,70 L50,80 M30,50 L20,50 M80,50 L70,50' stroke='white' stroke-width='5'/%3E%3C/svg%3E",
+            "sizes": "192x192",
+            "type": "image/svg+xml"
+        },
+        {
+            "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Ccircle cx='256' cy='256' r='225' fill='%234361ee'/%3E%3Cpath d='M150,200 L362,200 L362,300 L150,300 Z M256,100 L256,150 M256,350 L256,400 M150,250 L100,250 M412,250 L362,250' stroke='white' stroke-width='25'/%3E%3C/svg%3E",
+            "sizes": "512x512",
+            "type": "image/svg+xml"
+        }
+    ]
+}
+    
